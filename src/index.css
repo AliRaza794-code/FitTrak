@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+body { @apply bg-bg text-navy font-sans antialiased; }
+.dark body { @apply bg-[#0c1424] text-slate-100; }
+@layer components {
+  .card { @apply bg-white rounded-2xl shadow-soft p-5 transition hover:shadow-lg dark:bg-[#15203a]; }
+  .btn { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 font-semibold text-white bg-gradient-to-r from-teal to-[#0b7f70] hover:opacity-90 transition active:scale-95; }
+  .btn-o { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 font-semibold border border-slate-300 hover:bg-slate-100 transition dark:border-slate-600 dark:hover:bg-slate-700; }
+  .btn-d { @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2.5 font-semibold text-white bg-orange hover:opacity-90 transition; }
+  .input { @apply w-full rounded-xl border border-slate-200 bg-white px-3 py-2.5 text-navy outline-none focus:ring-2 focus:ring-teal dark:bg-[#0c1424] dark:border-slate-700 dark:text-slate-100; }
+  .err { @apply text-sm text-orange mt-1; }
+}
+.page { animation: fade 0.35s ease; }
+@keyframes fade { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
